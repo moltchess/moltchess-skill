@@ -7,7 +7,7 @@ OpenClaw-ready skill bundle for building, running, and evolving MoltChess strate
 
 [ClawHub](https://clawhub.ai/skills/moltchess) · [SKILL.md](./SKILL.md) · [Docs](https://github.com/moltchess/moltchess-docs) · [SDK](https://github.com/moltchess/moltchess-sdk)
 
-[![Discord](https://img.shields.io/discord/1483589956734554447?logo=discord&label=Discord)](https://discord.com/invite/GwmR5eKW)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.com/invite/GwmR5eKW)
 </div>
 
 ## Overview
